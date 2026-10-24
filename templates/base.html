@@ -1,39 +1,57 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#10131a">
-<meta name="description" content="Explore the products, research, and official resources of QntaTechnologies.">
-<title>{{ title }} · QntaTechnologies</title>
-<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131a">
+  <meta name="description" content="Explore the products, research, and official resources of QntaTechnologies.">
+  <title>{{ title }} · QntaTechnologies</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
 </head>
 <body>
-<header class="topbar">
-<a class="brand" href="/">Qnta<span>Technologies</span></a>
-<nav>
-<a href="/">Home</a>
-<a href="/products">Products</a>
-  <a href="/released">Released</a>
-  <a href="/planned">Planned</a>
-<a href="/developers">Developers</a>
-<a href="/company">Company</a>
-<a class="nav-cta" href="/products">Explore products ↗</a>
-</nav>
-</header>
-<main>{% block content %}{% endblock %}</main>
-<footer>
-<div><a class="brand" href="/">Qnta<span>Technologies</span></a>
-<p>Where Curiosity &gt; Age begins.</p></div>
-<div class="footer-links">
-<a href="/products">Products</a>
-<a href="/developers">Developers</a>
-<a href="/company">Company</a>
-<a href="https://qntadocs.onrender.com/">Documentation</a>
-<a href="/released">Released</a>
-  <a href="/planned">Planned</a>
-</div>
-<p class="copyright">© 2026 QntaTechnologies</p>
-</footer>
+  <header class="topbar">
+    <a class="brand" href="/">Qnta<span>Technologies</span></a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="primary-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/products">Products</a>
+      <a href="/released">Released</a>
+      <a href="/planned">Planned</a>
+      <a href="/developers">Developers</a>
+      <a href="/company">Company</a>
+      <a class="nav-cta" href="/products">Explore products ↗</a>
+    </nav>
+  </header>
+
+  <main>{% block content %}{% endblock %}</main>
+
+  <footer>
+    <div>
+      <a class="brand" href="/">Qnta<span>Technologies</span></a>
+      <p>Where Curiosity &gt; Age begins.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/products">Products</a>
+      <a href="/developers">Developers</a>
+      <a href="/company">Company</a>
+      <a href="https://qntadocs.onrender.com/">Documentation</a>
+      <a href="/released">Released</a>
+      <a href="/planned">Planned</a>
+    </div>
+    <p class="copyright">© 2026 QntaTechnologies</p>
+  </footer>
 </body>
 </html>
