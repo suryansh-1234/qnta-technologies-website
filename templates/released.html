@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-hero">
+  <div class="eyebrow">QNTA TECHNOLOGIES</div>
+  <h1>Released.</h1>
+  <p class="lead">Explore available projects and official resources published by QntaTechnologies.</p>
+</section>
+<section class="section compact">
+  {% if products %}
+  <div class="product-grid">
+    {% for p in products %}
+    <article class="product-card">
+      <div class="card-top">
+        <span class="card-mark">{{ p.name[0] }}</span>
+        <span class="status">{{ p.status }}</span>
+      </div>
+      <div class="category-label">{{ p.category }}</div>
+      <h3>{{ p.name }}</h3>
+      <p>{{ p.description }}</p>
+      <a class="card-link" href="/products/{{ p.slug }}">View details ↗</a>
+      {% if p.url %}
+      <a class="text-link" href="{{ p.url }}">Visit project ↗</a>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="muted">No released entries are listed yet.</p>
+  {% endif %}
+  <p class="muted catalogue-note">Statuses reflect the current portal catalogue.</p>
+  <a class="text-link" href="/products">View complete catalogue ↗</a>
+  <a class="text-link" href="/planned">Explore planned projects ↗</a>
+</section>
+{% endblock %}

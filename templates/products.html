@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-hero">
+<div class="eyebrow">THE QNTA FAMILY</div>
+<h1>Products &amp; resources.</h1>
+<p class="lead">Browse the complete published catalogue of QntaTechnologies projects and official resources.</p>
+</section>
+<section class="section compact">
+{% for category in categories %}
+<div class="category-section">
+<div class="section-heading"><h2>{{ category }}</h2></div>
+<div class="product-grid">
+{% for p in products if p.category == category %}
+<article class="product-card">
+<div class="card-top"><span class="card-mark">{{ p.name[0] }}</span><span class="status">{{ p.status }}</span></div>
+<div class="category-label">{{ p.category }}</div>
+<h3>{{ p.name }}</h3><p>{{ p.description }}</p>
+<a class="card-link" href="/products/{{ p.slug }}">View product page ↗</a>
+</article>
+{% endfor %}
+</div>
+</div>
+{% endfor %}
+<p class="muted catalogue-note">Project statuses reflect the published portal catalogue and may change as development progresses.</p>
+<a class="text-link" href="/products">Browse projects ↗</a>
+</section>
+{% endblock %}

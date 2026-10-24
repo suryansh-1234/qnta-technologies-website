@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+<div class="eyebrow">AN INDEPENDENT TECHNOLOGY ECOSYSTEM</div>
+<h1>Built from curiosity.<br><span>Designed to explore.</span></h1>
+<p class="lead">AI, software platforms, developer tools, and experiments brought together by one growing technology ecosystem.</p>
+<div class="actions">
+<a class="button primary" href="/products">Explore the ecosystem ↗</a>
+<a class="button secondary" href="https://qntadocs.onrender.com/">Read the documentation</a>
+</div>
+<div class="hero-note"><span class="dot"></span> Where Curiosity &gt; Age begins.</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<div><div class="eyebrow">THE QNTA FAMILY</div><h2>One ecosystem. Different ideas.</h2>
+<p class="muted">Explore products, research, and official resources.</p></div>
+<a class="text-link" href="/products">All 12 entries ↗</a>
+</div>
+{% for category in categories %}
+<div class="category-section">
+<h3>{{ category }}</h3>
+<div class="product-grid">
+{% for p in products if p.category == category %}
+<article class="product-card">
+<div class="card-top"><span class="card-mark">{{ p.name[0] }}</span><span class="status">{{ p.status }}</span></div>
+<div class="category-label">{{ p.category }}</div>
+<h3>{{ p.name }}</h3><p>{{ p.description }}</p>
+<a class="card-link" href="/products/{{ p.slug }}">Explore details ↗</a>
+</article>
+{% endfor %}
+</div>
+</div>
+{% endfor %}
+</section>
+<section class="banner">
+<div><div class="eyebrow">OUR DIRECTION</div><h2>Curiosity is the starting point.</h2>
+<p class="muted">Each project has its own purpose, while the wider ecosystem brings the work together.</p></div>
+<a class="button primary" href="/products">Explore products ↗</a>
+</section>
+{% endblock %}

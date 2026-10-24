@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-hero">
+  <div class="eyebrow">WHAT'S IN PROGRESS</div>
+  <h1>Planned &amp; in development.</h1>
+  <p class="lead">Explore experimental, planned, prototype, and in-development projects across QntaTechnologies.</p>
+</section>
+<section class="section compact">
+  {% if products %}
+  <div class="product-grid">
+    {% for p in products %}
+    <article class="product-card">
+      <div class="card-top">
+        <span class="card-mark">{{ p.name[0] }}</span>
+        <span class="status">{{ p.status }}</span>
+      </div>
+      <div class="category-label">{{ p.category }}</div>
+      <h3>{{ p.name }}</h3>
+      <p>{{ p.description }}</p>
+      <a class="card-link" href="/products/{{ p.slug }}">View project details ↗</a>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="muted">No planned or in-development entries are listed yet.</p>
+  {% endif %}
+  <p class="muted catalogue-note">A project listed here is not necessarily released or available for public use.</p>
+  <a class="text-link" href="/released">Explore released projects ↗</a>
+  <a class="text-link" href="/products">View complete catalogue ↗</a>
+</section>
+{% endblock %}

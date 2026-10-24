@@ -1,0 +1,33 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Development caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Flask data
+instance/
+
+# Backups: preserve locally, exclude from Git
+*.backup*
+static.backup*/
+templates.backup*/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
