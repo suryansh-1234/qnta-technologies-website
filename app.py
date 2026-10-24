@@ -59,6 +59,10 @@ CATEGORIES = ["AI & Research", "Platforms", "Developer Tools", "Company Resource
 def inject_globals():
     return {"categories": CATEGORIES}
 
+@app.route("/health")
+def check():
+	return "OK",200
+
 @app.route("/")
 def home():
     return render_template("index.html", title="Home", products=PRODUCTS)
