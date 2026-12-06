@@ -7,7 +7,7 @@ PRODUCTS = [
      "status":"Available",
      "description":"An AI assistant with multi-model chat, web search, citations, and file analysis.",
      "url":"https://qntaai.onrender.com"},
-    {"slug":"miniqntalm","name":"MiniQntaLM","category":"AI & Research",
+    {"slug":"miniqntalm","name":"QntaLM","category":"AI & Research",
      "status":"Experimental",
      "description":"An experimental language model built to explore how language models work from the ground up.",
      "url":None},
