@@ -7,10 +7,11 @@ PRODUCTS = [
      "status":"Available",
      "description":"An AI assistant with multi-model chat, web search, citations, and file analysis.",
      "url":"https://qntaai.onrender.com"},
-    {"slug":"miniqntalm","name":"QntaLM","category":"AI & Research",
-     "status":"Experimental",
-     "description":"An experimental language model built to explore how language models work from the ground up.",
-     "url":None},
+    {"slug":"qntalm","name":"QntaLM","category":"AI & Research",
+     "status":"Release",
+     "description":"An offline-first AI experience for Android, powered by local inference through llama.cpp.",
+     "url":"https://suryansh-1234.github.io/QntaLM-Website/",
+     "download_url":"https://github.com/suryansh-1234/QntaLM-Website/releases/download/v1.0/QntaLM-v1.0.apk"},
     {"slug":"qntaai-code","name":"QntaAI-Code","category":"AI & Research",
      "status":"In development",
      "description":"An AI coding project within the Qnta ecosystem.",
@@ -76,7 +77,7 @@ def products():
 def released():
     released_products = [
         p for p in PRODUCTS
-        if p["status"] in ("Available", "Official resource")
+        if p["status"] in ("Available", "Official resource", "Release")
     ]
     return render_template(
         "released.html",
@@ -89,7 +90,7 @@ def released():
 def planned():
     planned_products = [
         p for p in PRODUCTS
-        if p["status"] not in ("Available", "Official resource")
+        if p["status"] not in ("Available", "Official resource", "Release")
     ]
     return render_template(
         "planned.html",

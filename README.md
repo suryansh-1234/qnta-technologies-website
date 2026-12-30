@@ -1,85 +1,165 @@
-# QntaTechnologies Website
+# QntaTechnologies
 
-The official Flask website for QntaTechnologies, presenting its products,
-development projects, company information, and developer resources.
+<p align="center">
+  <strong>Where Curiosity &gt; Age begins.</strong>
+</p>
 
-## Features
+<p align="center">
+  Building technology, exploring ideas, and turning curiosity into useful products.
+</p>
 
-- Responsive website layout
-- Product catalogue with individual product pages
-- Separate pages for released resources and planned or developing projects
-- Developer and company information
-- JSON health endpoint at `/health`
-- Separate HTML templates, CSS, and JavaScript assets
+<p align="center">
+  <img src="https://img.shields.io/badge/Organization-QntaTechnologies-18181B?style=for-the-badge" alt="QntaTechnologies">
+  <img src="https://img.shields.io/badge/Backend-Flask-black?style=for-the-badge&logo=flask" alt="Flask">
+  <img src="https://img.shields.io/badge/Language-Python-blue?style=for-the-badge&logo=python" alt="Python">
+</p>
 
-## Project structure
+---
 
-```text
-qnta_technologies_website/
-├── app.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-├── templates/
-│   ├── base.html
-│   ├── index.html
-│   ├── products.html
-│   ├── product.html
-│   ├── released.html
-│   ├── planned.html
-│   ├── developers.html
-│   ├── company.html
-│   └── 404.html
-└── static/
-    ├── style.css
-    ├── css/
-    │   └── style.css
-    └── js/
-        └── main.js
-```
+## About
 
-## Run locally
+**QntaTechnologies** is an independent technology organization focused on software development, computer science, research, and building useful technology products.
 
-Python 3.10 or newer is recommended.
+This repository contains the source code for the official QntaTechnologies website, providing information about the organization, its products, projects, and developer resources.
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python app.py
-```
+## Product Ecosystem
 
-Open `http://127.0.0.1:5000` in your browser.
+### AI & Research
 
-On Termux, run these commands from the project directory.
+- **QntaAI** — AI assistant and multi-model experience.
+- **QntaLM** — Offline-first AI experience powered by local inference.
+- **QntaAI-Code** — AI coding project.
 
-## Routes
+### Platforms
 
-| Path | Purpose |
+- **QntaBrowser** — Android browser project.
+- **QntaOS** — Operating-system research and development.
+- **QntaSite** — Website creation and management platform.
+
+### Developer Tools
+
+- **QntaAuth** — Authentication and access management.
+- **QntaAPI** — Developer API platform.
+- **QntaDashboard** — Project and service monitoring.
+
+### Company Resources
+
+- **QntaDocs** — Qnta documentation.
+- **QntaInfrastructure** — Technical architecture documentation.
+- **QntaPresentation** — Official organization presentation.
+
+*Product availability and development status are maintained in the website catalogue.*
+
+## Technology Stack
+
+| Technology | Purpose |
 |---|---|
-| `/` | Homepage |
-| `/products` | Product catalogue |
+| Python | Backend programming |
+| Flask | Web framework |
+| HTML | Page structure |
+| CSS | Styling and responsive layouts |
+| JavaScript | Client-side functionality |
+| Jinja2 | Server-side templates |
+| Gunicorn | Production WSGI server |
+
+## Project Structure
+
+    qnta-technologies-website/
+    ├── app.py
+    ├── requirements.txt
+    ├── README.md
+    ├── .gitignore
+    ├── static/
+    │   └── style.css
+    └── templates/
+        ├── base.html
+        ├── index.html
+        ├── products.html
+        ├── product.html
+        ├── released.html
+        ├── planned.html
+        ├── developers.html
+        ├── company.html
+        └── 404.html
+
+## Getting Started
+
+### Requirements
+
+- Python 3.10 or newer
+- pip
+- Git
+
+### 1. Clone the repository
+
+    git clone https://github.com/suryansh-1234/qnta-technologies-website.git
+    cd qnta-technologies-website
+
+### 2. Install dependencies
+
+    python -m venv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+
+### 3. Run the application
+
+    python app.py
+
+Open http://127.0.0.1:5000 in your browser.
+
+### Termux
+
+The application can also be developed and run in Termux on Android using the same Python commands.
+
+## Application Routes
+
+| Route | Description |
+|---|---|
+| `/` | Organization homepage |
+| `/products` | Complete product catalogue |
 | `/products/<slug>` | Individual product details |
-| `/released` | Released products and official resources |
-| `/planned` | Other projects and planned work |
+| `/released` | Released products and resources |
+| `/planned` | Planned and developing projects |
 | `/developers` | Developer information |
-| `/company` | Company information |
-| `/health` | Deployment health check |
+| `/company` | Organization information |
+| `/health` | Application health endpoint |
 
-## Production
+## Production Deployment
 
-Install dependencies and run the application with Gunicorn:
+Use Gunicorn for production instead of Flask's development server.
 
-```bash
-gunicorn --workers 1 --threads 8 --timeout 120 app:app
-```
+    gunicorn --workers 1 --threads 8 --timeout 120 app:app
 
-The Flask development server is intended for local development.
-Use a production WSGI server for deployment.
+Configure the hosting provider to install dependencies and execute this command.
 
-## Configuration and safety
+Keep deployment secrets and environment-specific configuration outside the repository.
 
-- Do not commit secrets, `.env` files, virtual environments, Python caches,
-  or backup copies.
-- Keep deployment secrets in the hosting provider's environment settings.
-- Review changes before committing or publishing the project.
+## Development Principles
+
+- Build useful products.
+- Prioritize functionality, reliability, and maintainability.
+- Maintain understandable architecture.
+- Document meaningful changes.
+- Represent product availability accurately.
+- Protect credentials and private configuration.
+
+## Contributing
+
+Ideas, feedback, and constructive contributions are welcome.
+
+1. Understand the existing application structure.
+2. Keep changes focused and maintainable.
+3. Test affected routes and functionality.
+4. Document important changes.
+
+## Organization
+
+**QntaTechnologies**
+
+*Where Curiosity > Age begins.*
+
+---
+
+<p align="center">
+  <strong>Built with curiosity. Developed with purpose.</strong>
+</p>

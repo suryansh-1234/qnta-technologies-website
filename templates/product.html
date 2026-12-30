@@ -13,6 +13,9 @@
 {% else %}
 <a class="button primary" href="/products">Browse projects ↗</a>
 {% endif %}
+{% if product.download_url %}
+<a class="button secondary" href="{{ product.download_url }}">Download APK ↓</a>
+{% endif %}
 <a class="button secondary" href="/products">Browse catalogue</a>
 </div>
 </section>
